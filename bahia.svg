@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-labelledby="title desc">
+  <title id="title">Ricardo Vidal · Desarrollador Full Stack</title>
+  <desc id="desc">Atardecer en una bahía del sur de Chile, con cerros y grúas portuarias en el horizonte.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="248" rx="18"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#151b40"/>
+      <stop offset=".32" stop-color="#4f4c88"/>
+      <stop offset=".59" stop-color="#c56b92"/>
+      <stop offset=".75" stop-color="#ffb475"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffdd90"/>
+      <stop offset=".35" stop-color="#ffaf69" stop-opacity=".93"/>
+      <stop offset=".7" stop-color="#ff9666" stop-opacity=".4"/>
+      <stop offset="1" stop-color="#ff9666" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bay" x2="0" y2="1">
+      <stop stop-color="#b67791"/>
+      <stop offset=".23" stop-color="#735e93"/>
+      <stop offset=".7" stop-color="#303d70"/>
+      <stop offset="1" stop-color="#192647"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#0a1429"/>
+      <stop offset=".27" stop-color="#0d1830" stop-opacity=".97"/>
+      <stop offset=".46" stop-color="#101c39" stop-opacity=".85"/>
+      <stop offset=".57" stop-color="#122043" stop-opacity=".47"/>
+      <stop offset=".73" stop-color="#162244" stop-opacity="0"/>
+    </linearGradient>
+    <g id="crane" fill="currentColor" stroke="currentColor" stroke-linejoin="round">
+      <path d="M-19 0-7-41H6L16 0H10L2-36H-4L-13 0ZM-25-46H23V-38H-25Z"/>
+      <path d="M-81-49H33M-81-46H33M-62-49-2-76 29-49M-32-49-2-76M-3-76V-49M0-76V-49M-12-19H11M-15-10H13" fill="none" stroke-width="1.6"/>
+      <path d="M-22-49V-56H-8V-49M22-49V-57H32V-49M-49-46V-29M-53-29H-45" fill="none" stroke-width="1.3"/>
+      <circle cx="-2" cy="-76" r="1.7" stroke="none" fill="#ffac69"/>
+    </g>
+    <g id="pine" fill="#0a142a">
+      <path d="M0 0-7 20-3 18-11 34-6 32-15 49-9 46-20 65-12 62-24 81-3 76-3 93H3V76L24 81 12 62 20 65 9 46 15 49 6 32 11 34 3 18 7 20Z"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0H1200V248H0Z"/>
+    <ellipse fill="url(#light)" cx="888" cy="162" rx="360" ry="171"/>
+    <g fill="#fff0cf">
+      <circle cx="600" cy="39" r="1.7"/><circle cx="685" cy="21" r="1.2"/>
+      <circle cx="761" cy="56" r="1.4"/><circle cx="836" cy="16" r="1"/>
+      <circle cx="703" cy="65" r="1"/><circle cx="792" cy="30" r=".9"/>
+      <circle cx="980" cy="38" r=".9"/><circle cx="1170" cy="46" r="1.4"/>
+      <circle cx="1138" cy="27" r=".8"/><circle cx="1045" cy="61" r="1.2"/>
+      <path d="M1031 16 1032 21 1037 22 1032 23 1031 28 1030 23 1025 22 1030 21Z"/>
+    </g>
+    <circle cx="889" cy="140" r="39" fill="#fff4b1"/>
+    <path d="M590 93 665 86 703 88 756 93ZM657 107 720 101 788 107ZM922 87 994 81 1086 87ZM1003 99 1088 94 1170 99ZM734 130 800 125 873 130Z" fill="#ffd1ae" opacity=".47"/>
+    <path d="M518 150 670 127 695 138 747 129 782 142 816 144 870 163 947 151 980 135 1008 131 1039 115 1082 132 1100 126 1131 130 1200 102V199H518Z" fill="#935677"/>
+    <path d="M0 87 460 87 570 109 615 123 654 119 718 146 746 143 835 172 881 180 980 160 1007 148 1023 151 1066 136 1114 149 1140 127 1162 123 1200 135V195H0Z" fill="#5b4877"/>
+    <path d="M0 102 486 102 560 137 598 127 639 146 661 144 699 158 752 164 824 184H930L947 178 978 174 996 166 1023 164 1087 150 1138 156 1200 132V194H0Z" fill="#34335e"/>
+    <path fill="url(#bay)" d="M0 183H1200V248H0Z"/>
+    <g stroke-linecap="round" fill="none">
+      <path d="M806 184H958M854 187H916M822 190H869M880 191H940M864 195H912M872 199H931M857 203H902M869 207H914M857 212H882M891 216H923M872 222H901M877 228H893M884 235H910M869 241H889" stroke="#ffb46c" stroke-width="2.2" opacity=".85"/>
+      <path d="M868 184H908M879 187H897M865 191H904M886 195H913M881 199H895M870 203H899M885 207H906M883 212H897M881 216H889" stroke="#fff2ac" stroke-width="2"/>
+      <path d="M650 188H730M711 192H782M738 197H810M769 202H829M747 210H802M804 218H835M726 225H810M817 238H862M919 224H984M928 208H966M951 201H1026M972 232H1060M996 211H1129M1081 226H1165M1069 242H1196" stroke="#baa6db" stroke-width="2" opacity=".47"/>
+    </g>
+    <g color="#22264b">
+      <use xlink:href="#crane" transform="translate(1057 187) scale(.88)"/>
+      <use xlink:href="#crane" transform="translate(1122 187) scale(1.12)"/>
+    </g>
+    <g fill="#101c36">
+      <use xlink:href="#crane" transform="translate(1194 192) scale(1.45)" color="#101c36"/>
+      <path d="M945 189H991V185H1004V177H1026V182H1030V174H1043V180H1052V177H1076V172H1100V178H1121V184H1145V176H1200V197H1080L1064 193H945Z"/>
+      <path d="M763 192H812L804 201H770ZM775 192V184H783V192M778 185V179H780V185"/>
+    </g>
+    <path d="M963 191H976M984 191H989M1003 189H1009M1036 184H1039M1049 186H1053M1081 180H1096M1118 189H1126M1141 187H1144M1170 181H1186M772 195H778" stroke="#ffb46b" stroke-width="2"/>
+    <path d="M787 95Q794 93 798 99Q801 92 809 91M815 79Q821 77 824 82Q827 76 833 76M771 75Q775 74 778 78Q780 73 785 73" fill="none" stroke="#3c304e" stroke-width="2.3" stroke-linecap="round"/>
+    <path d="M0 122 396 141 528 172 576 156 625 174 663 168 747 191 647 193 715 208 747 211 799 232 830 248H0Z" fill="#162447"/>
+    <path d="M0 0H1200V248H0Z" fill="url(#shade)"/>
+    <path d="M325 248 505 222 557 209 587 199 617 202 656 215 685 219 714 232 770 241 788 248Z" fill="#0a142a"/>
+    <use xlink:href="#pine" transform="translate(561 153) scale(.8)"/>
+    <use xlink:href="#pine" transform="translate(588 123)"/>
+    <use xlink:href="#pine" transform="translate(611 159) scale(.62)"/>
+    <use xlink:href="#pine" transform="translate(640 137) scale(.95)"/>
+    <use xlink:href="#pine" transform="translate(663 165) scale(.72)"/>
+    <use xlink:href="#pine" transform="translate(685 189) scale(.55)"/>
+    <use xlink:href="#pine" transform="translate(709 203) scale(.42)"/>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="54" y="124" font-size="78" font-weight="700" letter-spacing="-3" fill="#fafbff">Ricardo Vidal<tspan fill="#ffbf65">_</tspan></text>
+      <text x="59" y="177" font-size="34" letter-spacing=".6" fill="#d2dff3">Desarrollador Full Stack</text>
+    </g>
+  </g>
+</svg>
